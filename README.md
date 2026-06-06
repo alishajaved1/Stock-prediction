@@ -167,6 +167,7 @@ Stock data is downloaded using **yfinance** library from Yahoo Finance.
  📁 **What's In This Project?**
 
 stock-prediction/
+
 ├── AI_PROJECT_STOCK_PREDICTION.ipynb    
 ├── MSFT_full_data.csv                   
 ├── predictions_output.xlsx               
